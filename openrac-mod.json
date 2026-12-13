@@ -4,7 +4,6 @@
   "name": "Todano music interior fix",
   "version": "1.0.0",
   "author": "",
-  "Co-authored": "Claude <noreply@anthropic.com>"
   "description": "Plays Todano's unused armoury interior track. Pick where it starts for the Sheepinator factory and the rocket silo: the entrance, the lift, or off.",
   "license": "GPL-3.0-or-later",
   "type": "script",
@@ -90,3 +89,4 @@
     }
   ]
 }
+Co-authored-by: Claude <noreply@anthropic.com>
