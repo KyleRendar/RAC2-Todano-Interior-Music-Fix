@@ -1,0 +1,91 @@
+{
+  "format": 2,
+  "id": "todano-music-interior-fix",
+  "name": "Todano music interior fix",
+  "version": "1.0.0",
+  "author": "",
+  "description": "Plays Todano's unused armoury interior track. Pick where it starts for the Sheepinator factory and the rocket silo: the entrance, the lift, or off.",
+  "license": "GPL-3.0-or-later",
+  "type": "script",
+  "api": "1.2",
+  "scripts": [
+    "main.luau"
+  ],
+  "games": {
+    "rac2": [
+      "ntsc",
+      "pal",
+      "ntsc2"
+    ]
+  },
+  "hooks": [],
+  "settings": [
+    {
+      "key": "sheepinator",
+      "name": "Sheepinator path",
+      "type": "choice",
+      "default": "entrance",
+      "choices": [
+        {
+          "value": "entrance",
+          "name": "Factory entrance"
+        },
+        {
+          "value": "elevator",
+          "name": "Elevator"
+        },
+        {
+          "value": "off",
+          "name": "Off"
+        }
+      ],
+      "description": "Where the interior song starts and stops, or Off for none. Takes effect at the next game start."
+    },
+    {
+      "key": "mines",
+      "name": "Rocket silo path",
+      "type": "choice",
+      "default": "entrance",
+      "choices": [
+        {
+          "value": "entrance",
+          "name": "Land mine gate"
+        },
+        {
+          "value": "elevator",
+          "name": "Elevator"
+        },
+        {
+          "value": "off",
+          "name": "Off"
+        }
+      ],
+      "description": "Where the interior song starts and stops, or Off for none. Takes effect at the next game start."
+    },
+    {
+      "key": "transition",
+      "name": "Music transition",
+      "type": "choice",
+      "default": "yeedil22",
+      "choices": [
+        {
+          "value": "yeedil24",
+          "name": "Yeedil number 24"
+        },
+        {
+          "value": "yeedil22",
+          "name": "Yeedil number 22"
+        },
+        {
+          "value": "boldan",
+          "name": "Boldan's transition"
+        },
+        {
+          "value": "notak",
+          "name": "Notak's transition"
+        }
+      ],
+      "description": "A short musical clip between the two songs. Takes effect at the next game start."
+    }
+  ]
+}
